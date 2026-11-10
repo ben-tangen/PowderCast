@@ -19,7 +19,7 @@ When putting together data for a model to train/test on, each season of a ski re
 | Top Elevation | 8000 ft |
 | Elevation Difference | 2000 ft |
 | **PRE-SEASON DATA**  |   |
-| Pre-season ONI/PDO/PNA/AO/NAO data from May-November | TBD  |
+| Pre-season ONI/PDO/PNA/AO/NAO data averaged over March-October | `oni_mar_oct`, `pdo_mar_oct`, ... |
 | **SEASON DATA**| |
 | Opening Date  | November 5th, 2024  |
 | Closing Date  | April 17th, 2025  |
@@ -47,6 +47,6 @@ Secondly, we could combine total snowfall and season length into one metric, a *
 
 ## Experiments
 
-TBD.
+See [results.md](results.md) for the first round of experiments and findings.
 Theoretically we want to experiment with predicting season length/snowfall with a bunch of different ML/NN methods.
 I think it would be best to use Linear Regression as a baseline, and then experiment with using different parameters, weights, and throwing neural networks into the mix.

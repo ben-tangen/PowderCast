@@ -1,0 +1,31 @@
+nearest_resort,station,station_name,normal_peak_swe_in,fc_peak_swe_in,pct_of_normal_peak_swe,normal_snow_days,fc_snow_days,snow_days_vs_normal
+Brighton Ski Resort,366:UT:SNTL,Brighton,25.01,23.1,92.39,211.85,211.46,-0.39
+Stevens Pass Ski Resort,791:WA:SNTL,Stevens Pass,40.41,35.53,87.94,212.44,207.94,-4.5
+Eldora Mountain Resort,564:CO:SNTL,Lake Eldora,13.44,12.53,93.19,197.98,197.9,-0.08
+Arapahoe Basin Ski Area,505:CO:SNTL,Grizzly Peak,19.23,19.1,99.31,232.07,236.67,4.6
+Palisades Tahoe Ski Resort,784:CA:SNTL,Palisades Tahoe,53.26,54.19,101.74,216.47,228.88,12.41
+Copper Mountain Ski Resort,415:CO:SNTL,Copper Mountain,16.59,16.12,97.17,223.24,226.03,2.78
+Schweitzer Mountain Resort,738:ID:SNTL,Schweitzer Basin,50.77,47.17,92.92,241.2,240.82,-0.37
+Heavenly Mountain Resort,518:CA:SNTL,Heavenly Valley,28.2,27.65,98.03,197.78,202.37,4.6
+Crystal Mountain Resort,642:WA:SNTL,Morse Lake,56.64,51.94,91.71,241.62,239.6,-2.02
+Crested Butte Ski Resort,380:CO:SNTL,Butte,15.72,15.36,97.69,209.82,212.35,2.53
+Vail Ski Resort,842:CO:SNTL,Vail Mountain,22.9,21.85,95.43,227.76,230.19,2.43
+Sierra-at-Tahoe Ski Resort,463:CA:SNTL,Echo Peak,43.6,41.38,94.9,200.38,204.83,4.45
+Winter Park Resort,335:CO:SNTL,Berthoud Summit,22.64,22.57,99.69,236.13,241.13,5.0
+Steamboat Ski Resort,457:CO:SNTL,Dry Lake,23.32,21.88,93.82,207.11,208.08,0.97
+Jackson Hole Mountain Resort,689:WY:SNTL,Phillips Bench,29.47,27.67,93.89,231.24,231.43,0.19
+Telluride Ski Resort,713:CO:SNTL,Red Mountain Pass,26.41,26.17,99.1,231.09,236.68,5.59
+Breckenridge Ski Resort,531:CO:SNTL,Hoosier Pass,17.6,17.69,100.51,234.87,240.27,5.4
+Park City Mountain Resort,684:UT:SNTL,Parleys Summit,17.37,15.75,90.65,185.02,184.37,-0.65
+Kirkwood Mountain Resort,356:CA:SNTL,Blue Lakes,32.6,32.37,99.28,219.64,226.59,6.95
+Taos Ski Valley,715:NM:SNTL,Red River Pass #2,8.22,7.99,97.16,161.73,163.05,1.32
+Sun Valley Resort,537:ID:SNTL,Hyndman,12.92,12.22,94.54,191.42,191.31,-0.11
+Alta Ski Area,820:UT:SNTL,Timpanogos Divide,23.3,21.57,92.55,191.22,190.99,-0.23
+Mt. Bachelor Ski Resort,815:OR:SNTL,Three Creeks Meadow,18.88,17.39,92.12,189.8,188.95,-0.85
+Snowbasin Resort,332:UT:SNTL,Ben Lomond Peak,40.32,37.63,93.34,213.69,216.3,2.61
+Aspen Snowmass,669:CO:SNTL,North Lost Trail,18.11,18.06,99.75,203.2,207.04,3.84
+Alyeska Resort,954:AK:SNTL,Turnagain Pass,41.38,41.17,99.49,246.37,246.0,-0.36
+Beaver Creek Ski Resort,556:CO:SNTL,Kiln,12.93,12.52,96.81,203.38,205.4,2.02
+Deer Valley Resort,330:UT:SNTL,Beaver Divide,12.24,11.41,93.24,179.73,179.88,0.14
+Big Sky Resort,385:MT:SNTL,Carrot Basin,30.8,29.45,95.64,255.58,256.29,0.71
+June Mountain Ski Resort,846:CA:SNTL,Virginia Lakes Ridge,19.79,21.23,107.31,204.98,213.27,8.29

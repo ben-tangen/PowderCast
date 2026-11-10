@@ -6,7 +6,7 @@
 - [PDO (Pacific Decadal Oscillation)](https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/index/ersst.v5.pdo.dat): Long-lived North Pacific ocean temperature pattern lasting years to decades; strengthens or weakens El Niño's effects.
 - [PNA (Pacific–North American pattern)](https://www.cpc.ncep.noaa.gov/products/precip/CWlink/pna/norm.pna.monthly.b5001.current.ascii): Jet stream pattern over the Pacific and North America; negative favors storms in the Intermountain West, positive favors dry ridging.
 - [AO (Arctic Oscillation)](https://www.cpc.ncep.noaa.gov/products/precip/CWlink/daily_ao_index/monthly.ao.index.b50.current.ascii): Strength of the winds holding cold air over the Arctic; negative lets cold air spill south.
-- [NAO (North Atlantic Oscillation)](https://www.cpc.ncep.noaa.gov/products/precip/CWlink/pna/norm.pna.monthly.b5001.current.ascii): Pressure seesaw between Iceland and the Azores; mainly affects the eastern US and Europe, so it serves as a control for Utah.
+- [NAO (North Atlantic Oscillation)](https://www.cpc.ncep.noaa.gov/products/precip/CWlink/pna/norm.nao.monthly.b5001.current.ascii): Pressure seesaw between Iceland and the Azores; mainly affects the eastern US and Europe, so it serves as a control for Utah.
 
 ## Ski Resort Datasets
 

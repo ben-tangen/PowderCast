@@ -1,4 +1,9 @@
-numpy
-pandas
-requests
-lxml
+numpy==2.5.4
+pandas==3.1.1
+requests==2.34.2
+lxml==6.1.3
+scikit-learn==1.9.1
+joblib==1.6.0
+matplotlib==3.11.2
+# PyTorch: setup.ps1 / setup.sh installs the CUDA (NVIDIA GPU) build when a GPU is found, otherwise this CPU build.
+torch==2.11.0

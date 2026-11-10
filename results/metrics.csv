@@ -1,0 +1,51 @@
+experiment,split,features,target,model,n,MAE,RMSE,R2
+A: multi-resort,leave-one-season-out,geo,season_snowfall_in,Mean (floor),260,137.17794919070033,179.34853910457085,-0.052553706546531354
+A: multi-resort,leave-one-season-out,geo,season_snowfall_in,Linear Regression,260,92.15770049314224,138.289885764256,0.37420885465618137
+A: multi-resort,leave-one-season-out,geo,season_snowfall_in,Ridge,260,91.82841930248833,137.4533234610737,0.3817571988391397
+A: multi-resort,leave-one-season-out,geo,season_snowfall_in,MLP (sklearn),260,77.80551438464286,124.92466937261385,0.4893245321375176
+A: multi-resort,leave-one-season-out,geo,season_snowfall_in,MLP (PyTorch),260,73.4940912099985,121.09312898985279,0.5201697976440748
+A: multi-resort,leave-one-season-out,geo,season_length,Mean (floor),260,25.802392634274238,34.90626654614461,-0.010856217039866944
+A: multi-resort,leave-one-season-out,geo,season_length,Linear Regression,260,21.11724520019359,25.572493845413266,0.45746376319803017
+A: multi-resort,leave-one-season-out,geo,season_length,Ridge,260,21.10304000738018,25.61482974459365,0.45566591178486915
+A: multi-resort,leave-one-season-out,geo,season_length,MLP (sklearn),260,14.140278716390354,19.215971715802088,0.6936574756261963
+A: multi-resort,leave-one-season-out,geo,season_length,MLP (PyTorch),260,12.196335719181942,16.592864680809452,0.7715846279579718
+A: multi-resort,leave-one-season-out,geo+climate,season_snowfall_in,Mean (floor),260,137.17794919070033,179.34853910457085,-0.052553706546531354
+A: multi-resort,leave-one-season-out,geo+climate,season_snowfall_in,Linear Regression,260,89.66113392468435,138.68269964203355,0.37064867277469415
+A: multi-resort,leave-one-season-out,geo+climate,season_snowfall_in,Ridge,260,88.94950267544702,137.8803591809047,0.3779097564530718
+A: multi-resort,leave-one-season-out,geo+climate,season_snowfall_in,MLP (sklearn),260,143.009516786617,201.8947488517567,-0.3338242985989748
+A: multi-resort,leave-one-season-out,geo+climate,season_snowfall_in,MLP (PyTorch),260,85.2448434976431,127.56861400182979,0.4674795967955244
+A: multi-resort,leave-one-season-out,geo+climate,season_length,Mean (floor),260,25.802392634274238,34.90626654614461,-0.010856217039866944
+A: multi-resort,leave-one-season-out,geo+climate,season_length,Linear Regression,260,21.117817243359987,25.647818644373686,0.4542629318621356
+A: multi-resort,leave-one-season-out,geo+climate,season_length,Ridge,260,21.11859173460977,25.687845951541107,0.4525581918763566
+A: multi-resort,leave-one-season-out,geo+climate,season_length,MLP (sklearn),260,27.91189021502715,35.04720384065417,-0.019035547976971268
+A: multi-resort,leave-one-season-out,geo+climate,season_length,MLP (PyTorch),260,29.791426673302283,40.035965187034236,-0.32979039281439215
+A: multi-resort,group-5fold-by-resort,geo,season_snowfall_in,Mean (floor),260,135.44372726561514,175.41425926259265,-0.006881510134565838
+A: multi-resort,group-5fold-by-resort,geo,season_snowfall_in,Linear Regression,260,89.79226292717541,130.40905709496005,0.4435013851784829
+A: multi-resort,group-5fold-by-resort,geo,season_snowfall_in,Ridge,260,88.42835463520328,129.45750146707573,0.45159296188104314
+A: multi-resort,group-5fold-by-resort,geo,season_snowfall_in,MLP (sklearn),260,82.44992989297246,126.5220652032111,0.4761811503146812
+A: multi-resort,group-5fold-by-resort,geo,season_snowfall_in,MLP (PyTorch),260,73.32253779484677,114.37615731389707,0.5719252802353586
+A: multi-resort,group-5fold-by-resort,geo,season_length,Mean (floor),260,25.729111520645816,34.88542869632625,-0.009649683952444033
+A: multi-resort,group-5fold-by-resort,geo,season_length,Linear Regression,260,23.404314495094212,30.70810522764089,0.21767244812775244
+A: multi-resort,group-5fold-by-resort,geo,season_length,Ridge,260,23.36501245922656,30.608945168841284,0.22271674474317105
+A: multi-resort,group-5fold-by-resort,geo,season_length,MLP (sklearn),260,17.847073374541456,23.462914524369694,0.5432837100626351
+A: multi-resort,group-5fold-by-resort,geo,season_length,MLP (PyTorch),260,16.965845782940203,24.021504476808126,0.5212784333910904
+A: multi-resort,group-5fold-by-resort,geo+climate,season_snowfall_in,Mean (floor),260,135.44372726561514,175.41425926259265,-0.006881510134565838
+A: multi-resort,group-5fold-by-resort,geo+climate,season_snowfall_in,Linear Regression,260,89.16596503140958,125.5063539440933,0.484557761549824
+A: multi-resort,group-5fold-by-resort,geo+climate,season_snowfall_in,Ridge,260,87.09688186942816,124.65914068448978,0.4914931170805571
+A: multi-resort,group-5fold-by-resort,geo+climate,season_snowfall_in,MLP (sklearn),260,76.94138654696299,114.27659313923292,0.5726702319188111
+A: multi-resort,group-5fold-by-resort,geo+climate,season_snowfall_in,MLP (PyTorch),260,64.39792130103478,98.12676965700719,0.6849180082315225
+A: multi-resort,group-5fold-by-resort,geo+climate,season_length,Mean (floor),260,25.729111520645816,34.88542869632625,-0.009649683952444033
+A: multi-resort,group-5fold-by-resort,geo+climate,season_length,Linear Regression,260,23.184743716808164,30.584411537734052,0.22396225897019062
+A: multi-resort,group-5fold-by-resort,geo+climate,season_length,Ridge,260,23.133836984117238,30.483596199848545,0.22906993034404333
+A: multi-resort,group-5fold-by-resort,geo+climate,season_length,MLP (sklearn),260,17.773346619766542,23.287630622714463,0.5500821817968862
+A: multi-resort,group-5fold-by-resort,geo+climate,season_length,MLP (PyTorch),260,27.488953927847056,70.86907555676318,-3.166737301466049
+B: Loveland,leave-one-season-out,climate,season_snowfall_in,Mean (floor),47,72.22012025901942,92.84824337196143,-0.04395085066162552
+B: Loveland,leave-one-season-out,climate,season_snowfall_in,Linear Regression,47,75.01626107410793,95.17203363259055,-0.09686042708086617
+B: Loveland,leave-one-season-out,climate,season_snowfall_in,Ridge,47,72.68302099980924,95.27921681992737,-0.09933239690795914
+B: Loveland,leave-one-season-out,climate,season_snowfall_in,MLP (sklearn),47,74.31944562937817,91.28116941088956,-0.009009045978105146
+B: Loveland,leave-one-season-out,climate,season_snowfall_in,MLP (PyTorch),47,85.29723056225066,109.88357197120735,-0.46217113580804203
+B: Loveland,leave-one-season-out,climate,season_length,Mean (floor),47,9.344125809435704,12.4384685932465,-0.04395085066162552
+B: Loveland,leave-one-season-out,climate,season_length,Linear Regression,47,9.539352429419855,12.694802788577363,-0.08742206687830367
+B: Loveland,leave-one-season-out,climate,season_length,Ridge,47,9.595669144867621,12.664354943808513,-0.08221206828000849
+B: Loveland,leave-one-season-out,climate,season_length,MLP (sklearn),47,11.597323533742316,15.850935238436014,-0.6953368729242697
+B: Loveland,leave-one-season-out,climate,season_length,MLP (PyTorch),47,10.709651865857714,15.016148483240652,-0.5214697873193797
