@@ -1,0 +1,9 @@
+target,model,features,n,split,MAE,RMSE,R2
+season_snowfall_in,Linear Regression,geo+climate,205,leave-one-season-out,84.2271484052071,135.76344457424963,0.41459770066293455
+season_snowfall_in,Linear Regression,geo+climate+nlp,205,leave-one-season-out,95.55801781273647,142.54369435663597,0.3546657011379387
+season_snowfall_in,Ridge,geo+climate,205,leave-one-season-out,83.281453559847,134.8120940696738,0.42277326634190115
+season_snowfall_in,Ridge,geo+climate+nlp,205,leave-one-season-out,91.2867726605854,138.73736848373508,0.38867010681342107
+season_length,Linear Regression,geo+climate,205,leave-one-season-out,19.52807129676362,24.38290465220245,0.5172199301565767
+season_length,Linear Regression,geo+climate+nlp,205,leave-one-season-out,20.372263805212594,25.223105568831528,0.483374822343138
+season_length,Ridge,geo+climate,205,leave-one-season-out,19.629890798700337,24.403686280625656,0.5163966294280372
+season_length,Ridge,geo+climate+nlp,205,leave-one-season-out,20.764505618727117,25.484078493977552,0.47262890738478813
