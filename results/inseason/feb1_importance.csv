@@ -1,0 +1,13 @@
+target,group,drop
+swe_apr1_in,Location & normals,2.7601688639744455
+swe_apr1_in,Snowpack so far,0.593304297412796
+swe_apr1_in,Precipitation so far,0.03468182787155651
+swe_apr1_in,Climate indices,0.0031215022206185104
+peak_swe_in,Location & normals,3.5646402010425455
+peak_swe_in,Snowpack so far,0.6741483005778539
+peak_swe_in,Precipitation so far,0.035721511738046365
+peak_swe_in,Climate indices,0.031884149547228444
+melt_out_day,Location & normals,3.33140680778724
+melt_out_day,Snowpack so far,0.327887091997721
+melt_out_day,Precipitation so far,0.042275470957556925
+melt_out_day,Climate indices,0.07230548480105119

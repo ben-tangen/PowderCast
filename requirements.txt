@@ -7,3 +7,6 @@ joblib==1.6.0
 matplotlib==3.11.2
 # PyTorch: setup.ps1 / setup.sh installs the CUDA (NVIDIA GPU) build when a GPU is found, otherwise this CPU build.
 torch==2.11.0
+# NLP: transformer sentence embeddings (nlp_inseason_experiment.py) and text cleaning (add_forecast_discussions.py)
+sentence-transformers==6.3.0
+nltk

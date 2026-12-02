@@ -1,0 +1,63 @@
+{
+  "trained_on": "1981-1982 .. 2017-2018",
+  "chosen": {
+    "swe_apr1_in": "nn",
+    "peak_swe_in": "nn",
+    "melt_out_day": "nn"
+  },
+  "models": {
+    "ridge_swe_apr1_in.joblib": {
+      "alpha": 1000,
+      "by_issue": true,
+      "climate": false,
+      "stack": false
+    },
+    "gbm_swe_apr1_in.joblib": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 100,
+      "max_iter": 400,
+      "climate": true,
+      "stack": false
+    },
+    "ridge_peak_swe_in.joblib": {
+      "alpha": 1,
+      "by_issue": true,
+      "climate": false,
+      "stack": false
+    },
+    "gbm_peak_swe_in.joblib": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 100,
+      "max_iter": 400,
+      "climate": true,
+      "stack": false
+    },
+    "ridge_melt_out_day.joblib": {
+      "alpha": 10,
+      "by_issue": true,
+      "climate": false,
+      "stack": false
+    },
+    "gbm_melt_out_day.joblib": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 100,
+      "max_iter": 400,
+      "climate": false,
+      "stack": false
+    },
+    "nn_ensemble.pt": {
+      "layers": 3,
+      "width": 64,
+      "dropout": 0.0,
+      "lr": 0.00036628341624606644,
+      "weight_decay": 0.00030401395269679966,
+      "batch": 1024,
+      "climate": true,
+      "stack": false,
+      "best_epoch": 4
+    }
+  }
+}
